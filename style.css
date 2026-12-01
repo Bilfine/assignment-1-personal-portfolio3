@@ -1,0 +1,197 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+body{
+    background-color:#F4F7FD;
+}
+.my-container{
+    width:70%;
+    margin:auto;
+    margin-top:15px;
+    margin-bottom:15px;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.color1{
+    background-color: #19477B;
+}
+.color2{
+    background-color: white;
+}
+.color3{
+    color: #267ea6;
+    font-weight: bold;
+}
+h3{
+    color: #19477B;
+}
+/* =============================================== */
+.first{
+    text-align: center;
+    height: 180px;
+    /* in all divs */
+    margin-bottom:20px;
+    padding:25px;
+    border-radius: 15px;
+}
+.first h2{
+    color:white;
+    margin-bottom:18px;
+}
+.first p{
+    color:#bbd7ec;
+    margin-bottom:25px;
+}
+.first a{
+    color:white;
+    background-color: #2a669883;
+    border:1px solid #4977A5;
+    padding:12px;
+    border-radius: 18px;
+    font-size:12px;
+    text-decoration: none;
+}
+/* ============================================ */
+.second{
+    padding:25px;
+    margin-bottom:20px;
+    height: 240px;
+    border-radius: 15px;
+}
+.second h3{
+    margin-bottom:15px;
+}
+hr{
+    border:none;
+    height: 1px;
+    background-color:#90c0e4;
+}
+.img{
+    /* background-color: red; */
+    width:13%;
+    padding:10px;
+    margin-top:10px;
+    text-align: center;
+}
+/* when using inline-block , there is a white space between elements due to space or new line in html so the sumation of widths of
+elements may exceed our original width so we must decrease the width of elements to leave a little space for white space */
+.content{
+    /* background-color: aqua; */
+    width:83%;
+}
+.second .content{
+    margin-left:16px;
+}
+.img img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.img, .content {
+    display: inline-block;
+}
+.content a{
+    border-radius: 10px;
+    font-size:14px;
+    text-decoration: none;
+    padding:15px;
+    color:white;
+}
+/* =========================================== */
+.third{
+    padding:25px;
+    margin-bottom:20px;
+    height: 280px;
+    border-radius: 15px;
+}
+.third h3{
+    margin-bottom:15px;
+}
+.third hr{
+    margin-bottom:20px;
+}
+.skills{
+    margin-top:20px;
+    text-align: center;
+}
+.skill{
+    text-align: start;
+    width:24%;
+    background-color: #f0f7fa;
+    display:inline-block;
+    border-radius: 15px;
+    padding:25px;
+    border:1px solid  #dbf1fb
+}
+/* =========================================== */
+.fourth{
+    padding:25px;
+    margin-bottom:20px;
+    border-radius: 15px;
+}
+.fourth h3{
+    margin-bottom:10px;
+}
+.fourth hr{
+    margin-bottom:20px;
+}
+.exp{
+    height: 200px;
+    padding:25px;
+    margin-bottom:15px;
+    background-color: #f0f7fa;
+    border-radius: 15px;
+    border-left: 4px solid #19477B;
+}
+.exp .img{
+    text-align: start;
+}
+.exp .img img{
+    width: 80px;
+    height: 80px;
+    border-radius: 15px;
+    border:1px solid #70b6ec;
+}
+.exp .content {
+    margin-bottom:20px;
+}
+/* =========================================== */
+.fifth{
+    padding:25px;
+    margin-bottom:20px;
+    height: 170px;
+    border-radius: 15px;
+}
+.fifth h3{
+    margin-bottom:10px;
+}
+.fifth hr{
+    margin-bottom:20px;
+}
+.fifth h3, .fifth p{
+    color:white;
+}
+.fifth p{
+    margin-bottom:28px;
+    font-size:13px;
+}
+.fifth a{
+    color:white;
+    background-color: #2a669883;
+    border:1px solid #4977A5;
+    padding:14px;
+    border-radius: 10px;
+    font-size:13px;
+    text-decoration: none;
+}
+/* ========================================== */
+.six{
+    background-color: #061A36;
+    padding:25px;
+    text-align: center;
+    border-radius: 15px;
+}
+.six p{
+    color:white;
+}
